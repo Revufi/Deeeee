@@ -1,6 +1,6 @@
 body {
 margin: 0;
-font-family: Arial, sans-serif;
+font-family: Arial;
 background: #0f172a;
 color: #e2e8f0;
 }
@@ -9,7 +9,6 @@ header {
 background: #020617;
 padding: 20px;
 text-align: center;
-border-bottom: 1px solid #1e293b;
 }
 
 nav a {
@@ -22,11 +21,6 @@ nav a:hover {
 color: white;
 }
 
-.hero {
-padding: 40px;
-text-align: center;
-}
-
 section {
 padding: 40px;
 max-width: 900px;
@@ -36,24 +30,19 @@ margin: auto;
 .card {
 background: #020617;
 padding: 20px;
-margin-bottom: 20px;
+margin: 15px 0;
 border-radius: 10px;
-border: 1px solid #1e293b;
-}
-
-.list {
-line-height: 2;
 }
 
 img {
+width: 100%;
 margin-top: 20px;
-max-width: 100%;
 border-radius: 10px;
 }
 
 footer {
 text-align: center;
 padding: 20px;
+margin-top: 30px;
 border-top: 1px solid #1e293b;
-margin-top: 40px;
 }
